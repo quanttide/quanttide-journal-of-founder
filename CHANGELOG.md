@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### 迁出
+
+- `game/` 分区（4 篇日志：2026-10-24、10-25、10-26、11-06）迁出至游戏研发领域仓日志子模块 `quanttide-journal-of-game-development`，按域/月重排——豫东战棋两篇入 `qtgame-war/`、研发反馈与奇迹暖暖构想两篇入 `default/`；源侧不留副本
+
 ### 新增
 
 - `default/2026-10-29.md`、`agent/2026-10-29.md`、`code/2026-10-29.md`：三集 10-29 日志，自 `data/context` 由 `qtfounder asset maintain` 迁入；`agent/`、`code/` 为新增域目录
