@@ -10,6 +10,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+- 9 篇隔天日志归位，自 context 迁入：default 集 11-22 至 12-02 共 7 篇、game 集 11-28、credit 集 11-28
+
 ### 迁出
 
 - `game/` 分区（4 篇日志：2026-10-24、10-25、10-26、11-06）迁出至游戏研发领域仓日志子模块 `quanttide-journal-of-game-development`，按域/月重排——豫东战棋两篇入 `qtgame-war/`、研发反馈与奇迹暖暖构想两篇入 `default/`；源侧不留副本
