@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Removed
+
+- `fiction/` 三篇日志（2026-10-31、11-01、11-17）迁至 quanttide-journal-of-fiction-production
+
 - 9 篇隔天日志归位，自 context 迁入：default 集 11-22 至 12-02 共 7 篇、game 集 11-28、credit 集 11-28
 
 ### 迁出
