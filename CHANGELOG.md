@@ -12,6 +12,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### 变更
 
+- 落位规矩由月份两层改为平铺：`<域>/YYYY-MM-DD.md`（如 `default/2026-10-06.md`），CONTRIBUTING.md 命名规则与 README.md 同步，与仓内现状一致
+
 - `default/`、`devops/`、`family/` 的 `2026-12/` 月份目录改回平铺：11 篇日志移回各自域目录顶层，空月份目录删除，内容未改
 
 ### Removed
