@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### 变更
+
+- `default/`、`devops/`、`family/` 的 `2026-12/` 月份目录改回平铺：11 篇日志移回各自域目录顶层，空月份目录删除，内容未改
+
 ### Removed
 
 - `fiction/` 三篇日志（2026-10-31、11-01、11-17）迁至 quanttide-journal-of-fiction-production
